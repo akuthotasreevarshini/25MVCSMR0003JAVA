@@ -1,6 +1,6 @@
 package week2;
 
-class Student{
+class Student {
     int id;
     String name;
 
@@ -9,9 +9,10 @@ class Student{
         this.name = name;
     }
 }
+
 public class StudentEx {
     public static void main(String[] args) {
-        Student obj= new Student(20,"sree");
+        Student obj = new Student(20, "sree");
         System.out.println(obj.id);
         System.out.println(obj.name);
     }

@@ -21,4 +21,9 @@ no return type
 name should be same as class name
 It is used to initialize an object
 It is called when an object is created
+
+
+ TYPES
+multi level
+single
  */

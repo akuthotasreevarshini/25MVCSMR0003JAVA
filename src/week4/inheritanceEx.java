@@ -32,7 +32,7 @@ acquiring properties & methods from 1 class to another class
 
 total 5
 
-single
+single level
 multiple level
 hierarchical
  */
